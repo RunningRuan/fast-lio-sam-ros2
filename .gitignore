@@ -1,0 +1,31 @@
+# ROS / colcon
+/build*/
+/install*/
+/log*/
+/devel*/
+/.fastlio-background/
+/.*_bag.lock
+/src/fast_lio_sam_ros2/Log/
+/src/fast_lio_sam_ros2/PCD/
+
+# Local maps and recordings
+/*_bag*/
+/extend_prior_*/
+/experiment_*/
+/mid360_map*/
+*.pcd
+*.pcd.sessions/
+*.bag
+*.db3
+*.mcap
+*.log
+
+# Local development
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.env
+.env.*
+*.pem
+*.key

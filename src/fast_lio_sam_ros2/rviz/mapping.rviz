@@ -1,0 +1,103 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Optimized map
+      Enabled: true
+      Topic:
+        Value: /fast_lio_sam/mapping/map_global_optimized
+        History Policy: Keep Last
+        Depth: 1
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+      Position Transformer: XYZ
+      Color Transformer: Intensity
+      Channel Name: intensity
+      Use rainbow: true
+      Invert Rainbow: false
+      Autocompute Intensity Bounds: false
+      Min Intensity: 0
+      Max Intensity: 160
+      Alpha: 0.72
+      Style: Flat Squares
+      Size (m): 0.10
+      Decay Time: 0
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Live LiDAR scan
+      Enabled: false
+      Topic:
+        Value: /cloud_registered
+        History Policy: Keep Last
+        Depth: 3
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+      Position Transformer: XYZ
+      Color Transformer: Intensity
+      Channel Name: intensity
+      Use rainbow: true
+      Invert Rainbow: false
+      Autocompute Intensity Bounds: false
+      Min Intensity: 0
+      Max Intensity: 120
+      Alpha: 0.85
+      Style: Points
+      Size (Pixels): 2
+      Decay Time: 0
+      Selectable: false
+    - Class: rviz_default_plugins/Path
+      Name: Trajectory
+      Enabled: true
+      Topic:
+        Value: /path
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+      Line Style: Billboards
+      Line Width: 0.13
+      Color: 80; 255; 105
+      Alpha: 1
+      Buffer Length: 1
+      Offset:
+        X: 0
+        Y: 0
+        Z: 0.10
+    - Class: rviz_default_plugins/Odometry
+      Name: Robot pose
+      Enabled: true
+      Topic:
+        Value: /Odometry
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+      Shape:
+        Value: Axes
+        Axes Length: 1.6
+        Axes Radius: 0.14
+      Keep: 1
+      Position Tolerance: 0
+      Angle Tolerance: 0
+      Covariance:
+        Value: false
+  Global Options:
+    Background Color: 0; 0; 0
+    Fixed Frame: waist_init
+    Frame Rate: 20
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/FocusCamera
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 43
+      Focal Point:
+        X: 0.6
+        Y: 1.95
+        Z: 0.35
+      Pitch: 1.18
+      Yaw: 3.70
+      Target Frame: <Fixed Frame>
+Window Geometry:
+  Width: 1200
+  Height: 740

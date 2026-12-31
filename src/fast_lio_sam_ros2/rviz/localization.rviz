@@ -1,0 +1,36 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Saved map
+      Enabled: true
+      Topic:
+        Value: /localization/map_cloud
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+      Style: Points
+      Size (Pixels): 2
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Deskewed scan
+      Enabled: true
+      Topic:
+        Value: /cloud_registered_body
+      Style: Points
+      Size (Pixels): 2
+    - Class: rviz_default_plugins/Pose
+      Name: Robot pose
+      Enabled: true
+      Topic:
+        Value: /localization/pose
+      Shape: Axes
+  Global Options:
+    Fixed Frame: map
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/SetInitialPose
+      Topic:
+        Value: /initialpose
